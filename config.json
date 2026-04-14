@@ -1,0 +1,9 @@
+{
+  "db_type": "mssql",
+  "sqlite_path": "/Users/mymac/NetYok/netyok.db",
+  "host": "localhost",
+  "port": 1433,
+  "database": "MyDB",
+  "username": "sa",
+  "password": "Passw0rd"
+}
